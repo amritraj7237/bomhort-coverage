@@ -1,0 +1,10 @@
+{
+  "_comment": "Rules endoflife.date's own PURL identifiers do not cover. Explicit only: no fuzzy matching. cycle_from says where the release cycle comes from.",
+  "rules": [
+    { "type": "golang", "name": "stdlib", "product": "go", "cycle_from": "version" },
+    { "type": "apk", "qualifier": "distro", "qualifier_prefix": "alpine-", "product": "alpine-linux", "cycle_from": "qualifier" },
+    { "type": "deb", "qualifier": "distro", "qualifier_prefix": "debian-", "product": "debian", "cycle_from": "qualifier" },
+    { "type": "deb", "qualifier": "distro", "qualifier_prefix": "ubuntu-", "product": "ubuntu", "cycle_from": "qualifier" },
+    { "type": "rpm", "qualifier": "distro", "qualifier_prefix": "rhel-", "product": "rhel", "cycle_from": "qualifier" }
+  ]
+}

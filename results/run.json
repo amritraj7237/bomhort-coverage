@@ -1,0 +1,164 @@
+{
+  "sboms": [
+    {
+      "sbom": "argo-cd_3_3_0_spdx.json",
+      "format": "spdx",
+      "generator": "Tool: bom-v0.7.1, Tool: cncf-automation-sbom-generator, Tool: go-licenses",
+      "purls": 286
+    },
+    {
+      "sbom": "armada_0_20_9_spdx.json",
+      "format": "spdx",
+      "generator": "Tool: bom-v0.7.1, Tool: cncf-automation-sbom-generator, Tool: go-licenses",
+      "purls": 211
+    },
+    {
+      "sbom": "artifact-hub_1_22_0_spdx.json",
+      "format": "spdx",
+      "generator": "Tool: bom-v0.7.1, Tool: cncf-automation-sbom-generator, Tool: go-licenses",
+      "purls": 362
+    },
+    {
+      "sbom": "athenz_1_12_37_spdx.json",
+      "format": "spdx",
+      "generator": "Tool: bom-v0.7.1, Tool: cncf-automation-sbom-generator, Tool: go-licenses",
+      "purls": 100
+    },
+    {
+      "sbom": "backstage_1_50_3_spdx.json",
+      "format": "spdx",
+      "generator": "Tool: bom-v0.7.1, Tool: cncf-automation-sbom-generator, Tool: go-licenses",
+      "purls": 0
+    },
+    {
+      "sbom": "backstage_1_50_4_spdx.json",
+      "format": "spdx",
+      "generator": "Tool: mikebom-0.1.0-alpha.9, Organization: mikebom contributors",
+      "purls": 572
+    },
+    {
+      "sbom": "cert-manager_1_20_1_spdx.json",
+      "format": "spdx",
+      "generator": "Tool: bom-v0.7.1, Tool: cncf-automation-sbom-generator, Tool: go-licenses",
+      "purls": 175
+    },
+    {
+      "sbom": "cilium_1_19_2_spdx.json",
+      "format": "spdx",
+      "generator": "Tool: bom-v0.7.1, Tool: cncf-automation-sbom-generator, Tool: go-licenses",
+      "purls": 254
+    },
+    {
+      "sbom": "in-toto_2_3_0_spdx.json",
+      "format": "spdx",
+      "generator": "Tool: bom-v0.7.1, Tool: cncf-automation-sbom-generator, Tool: go-licenses",
+      "purls": 0
+    },
+    {
+      "sbom": "keycloak_26_5_7_spdx.json",
+      "format": "spdx",
+      "generator": "Tool: bom-v0.7.1, Tool: cncf-automation-sbom-generator, Tool: go-licenses",
+      "purls": 0
+    },
+    {
+      "sbom": "argoproj_argo-cd.spdx.json",
+      "format": "spdx",
+      "generator": "Tool: protobom-v0.0.0-20261211175634-881d89df422b+dirty, Tool: GitHub.com-Dependency-Graph, Tool: dependabot",
+      "purls": 1814
+    },
+    {
+      "sbom": "backstage_backstage.spdx.json",
+      "format": "spdx",
+      "generator": "Tool: protobom-v0.0.0-20261211175634-881d89df422b+dirty, Tool: GitHub.com-Dependency-Graph",
+      "purls": 9551
+    },
+    {
+      "sbom": "in-toto_in-toto.spdx.json",
+      "format": "spdx",
+      "generator": "Tool: protobom-v0.0.0-20261211175634-881d89df422b+dirty, Tool: GitHub.com-Dependency-Graph, Tool: dependabot",
+      "purls": 71
+    },
+    {
+      "sbom": "keycloak_keycloak.spdx.json",
+      "format": "spdx",
+      "generator": "Tool: protobom-v0.0.0-20261211175634-881d89df422b+dirty, Tool: GitHub.com-Dependency-Graph",
+      "purls": 1869
+    },
+    {
+      "sbom": "kubeflow_pipelines.spdx.json",
+      "format": "spdx",
+      "generator": "Tool: protobom-v0.0.0-20261211175634-881d89df422b+dirty, Tool: GitHub.com-Dependency-Graph, Tool: dependabot",
+      "purls": 2178
+    },
+    {
+      "sbom": "syft_alpine_cdx_1_6.cdx.json",
+      "format": "cyclonedx",
+      "generator": "syft 1.57.2",
+      "purls": 14
+    }
+  ],
+  "http": {
+    "endoflife.date": {
+      "requests": 14,
+      "cache_hits": 3,
+      "status": {
+        "200": 14
+      },
+      "p50_ms": 521,
+      "p95_ms": null
+    },
+    "api.deps.dev": {
+      "requests": 5930,
+      "cache_hits": 6,
+      "status": {
+        "200": 5885,
+        "404": 45
+      },
+      "p50_ms": 176,
+      "p95_ms": 501
+    },
+    "registry.npmjs.org": {
+      "requests": 4374,
+      "cache_hits": 2,
+      "status": {
+        "200": 4368,
+        "404": 6
+      },
+      "p50_ms": 314,
+      "p95_ms": 1323
+    },
+    "repo1.maven.org": {
+      "requests": 499,
+      "cache_hits": 0,
+      "status": {
+        "200": 481,
+        "404": 18
+      },
+      "p50_ms": 277,
+      "p95_ms": 562
+    },
+    "proxy.golang.org": {
+      "requests": 811,
+      "cache_hits": 3,
+      "status": {
+        "200": 811
+      },
+      "p50_ms": 517,
+      "p95_ms": 820
+    },
+    "pypi.org": {
+      "requests": 247,
+      "cache_hits": 0,
+      "status": {
+        "200": 246,
+        "404": 1
+      },
+      "p50_ms": 315,
+      "p95_ms": 2011
+    }
+  },
+  "eol_index": {
+    "products": 490,
+    "purl_identifiers": 985
+  }
+}
