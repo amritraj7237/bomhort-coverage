@@ -44,3 +44,5 @@ Raw numbers are in `results/summary.md`, and every row is in `results/components
    repo1 worked (p50 277 ms). → Fetch once per distinct package per refresh, in the daily `cve-refresher` pass.
 
 6. **#529 comes for free.** The same deps.dev response flags 114 rows as deprecated (`isDeprecated`).
+
+7. **Go's major-version blind spot is real.** A newer Go major is a different module path (`…/v2`), so a same-path "latest" hides it. `go_major.py` asked the Go module proxy for the next major paths of all 814 Go modules: **73 (9%) have a newer major path** (35 could not be evaluated). Of the 883 Go rows a same-path check calls current (distance 0), **100 are at least one major behind**; of all 1,939 rows it calls 0–2, 166 (8.6%). Examples: `sigstore/cosign` v1 while v4 exists, `cenkalti/backoff/v4` while v7 exists. (The script checks up to 5 majors ahead, so some gaps may be larger.) Raw: `results/go_major.csv`.
